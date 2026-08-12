@@ -1,0 +1,17 @@
+# ESP32 build artifacts
+*.bin
+*.elf
+*.hdr
+*.zip
+*.ota
+build/
+.out/
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
